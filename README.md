@@ -29,7 +29,7 @@ The `label` field indicates whether a complaint met the study’s inclusion crit
 
 ## Privacy and responsible use
 
-- **Privacy.** We preserved the CFPB’s redactions. The remaining text can still describe sensitive financial and family circumstances. Please do not attempt to identify individuals, reconstruct redacted information, or link narratives to personal records. When sharing results, use aggregate summaries or paraphrases where possible.
+- **Privacy.** We preserved the CFPB’s redactions. The remaining text can still describe sensitive financial and family circumstances. Please do not attempt to identify individuals, reconstruct redacted information, or link narratives to personal records.
 - **Interpretation.** The narratives reflect consumers’ reported experiences. We reviewed them for relevance without independently verifying the allegations. Voluntary complaints cannot establish how common financial abuse is among older adults.
 
 ## Citation
@@ -40,4 +40,4 @@ If you use this dataset, please acknowledge the CFPB Consumer Complaint Database
 
 ## Contact
 
-For questions or privacy concerns, contact [Protik Dey](mailto:protik.dey@my.utsa.edu). Please avoid sharing complaint text in public issues.
+For questions or privacy concerns, contact  Protik Dey at (mailto:protik.dey@utsa.edu). Please avoid sharing complaint text in public issues.
