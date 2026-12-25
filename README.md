@@ -6,7 +6,7 @@ This repository contains **3,832 consumer complaint narratives** about financial
 
 ## About the study
 
-We screened complaints using keyword searches and a fine-tuned DeBERTa-v3-large classifier. Researchers reviewed each included narrative for relevance. We randomly selected **1,500 of the 3,832 narratives** for qualitative analysis to examine the forms of harm people reported, the circumstances that contributed to them, and their consequences.
+We screened complaints using keyword searches and a fine-tuned DeBERTa-v3-large classifier. Researchers reviewed each included narrative for relevance. We randomly selected **1,500 of the 3,832 narratives** for qualitative analysis to examine the forms of abuse people reported, the circumstances that contributed to them, and their consequences.
 
 ## Column descriptions
 
