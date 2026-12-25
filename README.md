@@ -25,7 +25,7 @@ The file [`final_dataset_v1_shuffled.csv`](./final_dataset_v1_shuffled.csv) cont
 | `predicted_label` | Model prediction of relevance, when available. |
 | `confidence_score` | Model confidence in its prediction, when available. |
 
-The `label` field indicates whether a complaint met the study’s inclusion criteria. It does not identify a category of financial abuse. The six categories reported in the paper describe the qualitatively coded sample.
+The `label` field indicates whether a complaint met the study’s inclusion criteria.
 
 ## Privacy and responsible use
 
@@ -40,4 +40,4 @@ If you use this dataset, please acknowledge the CFPB Consumer Complaint Database
 
 ## Contact
 
-For questions or privacy concerns, contact  Protik Dey at (mailto:protik.dey@utsa.edu). Please avoid sharing complaint text in public issues.
+For questions or privacy concerns, contact  Protik Dey at protik.dey@utsa.edu.
