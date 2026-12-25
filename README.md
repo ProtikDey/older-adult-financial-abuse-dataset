@@ -20,7 +20,7 @@ The file [`final_dataset_v1_shuffled.csv`](./final_dataset_v1_shuffled.csv) cont
 | `Date received` | Date the CFPB received the complaint. The file contains both day-month-year dates and ISO 8601 timestamps. |
 | `Product` | Financial product or service associated with the complaint. |
 | `keyword` | Search term matched in the narrative, if available. |
-| `label` | Final human-reviewed relevance decision. All rows are labeled `relevant`. |
+| `label` | Final human-reviewed relevance decision. All rows are labeled `relevant` because this dataset contains only relevant complaints. |
 | `notes` | Optional annotations recorded during review. |
 | `predicted_label` | Model prediction of relevance, when available. |
 | `confidence_score` | Model confidence in its prediction, when available. |
@@ -30,7 +30,7 @@ The `label` field indicates whether a complaint met the study’s inclusion crit
 ## Privacy and responsible use
 
 - **Privacy.** We preserved the CFPB’s redactions. The remaining text can still describe sensitive financial and family circumstances. Please do not attempt to identify individuals, reconstruct redacted information, or link narratives to personal records.
-- **Interpretation.** The narratives reflect consumers’ reported experiences. We reviewed them for relevance without independently verifying the allegations. Voluntary complaints cannot establish how common financial abuse is among older adults.
+- **Interpretation.** The narratives reflect consumers’ reported experiences. We reviewed them for relevance but did not independently verify the allegations. Voluntary complaints cannot establish how common financial abuse is among older adults.
 
 ## Citation
 
@@ -40,4 +40,4 @@ If you use this dataset, please acknowledge the CFPB Consumer Complaint Database
 
 ## Contact
 
-For questions or privacy concerns, contact  Protik Dey at protik.dey@utsa.edu.
+For questions, contact Protik Dey at protik.dey@utsa.edu.
